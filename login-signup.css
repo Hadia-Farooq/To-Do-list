@@ -36,12 +36,12 @@ body {
 }
 
 .auth-card h1 span {
-    color: #718653;
+    color: #5c684b;
 }
 
 .subtitle {
     text-align: center;
-    color: #8B806F;
+    color: #756e64;
     font-size: 12px;
     margin-bottom: 30px;
 }
@@ -70,11 +70,11 @@ input {
     margin-bottom: 17px;
     outline: none;
     font-size: 13px;
-    color: #594638;
+    color: #554438;
 }
 
 input:focus {
-    border-color: #718653;
+    border-color: #728459;
 }
 
 button {

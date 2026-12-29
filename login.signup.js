@@ -1,9 +1,10 @@
+// SUPABASE CONNECTION
+
 const { createClient } = supabase;
 
-
 let projecturl = "https://liyuocmivgcjqhkxofrh.supabase.co";
-let publishkey = "sb_publishable_WkRgl9ZTBzPtu9OpCWhaXg_uW75Qzrv";
 
+let publishkey = "sb_publishable_WkRgl9ZTBzPtu9OpCWhaXg_uW75Qzrv";
 
 const client = createClient(projecturl, publishkey);
 // SIGNUP
@@ -41,16 +42,14 @@ if (signupForm) {
         if (error) {
 
             alert(error.message);
-
-        } else if (data.session) {
-
-            alert("Your account has been created successfully!");
-
-            window.location.href = "index.html";
-
         } else {
 
-            alert("Account created! Please verify your email before logging in.");
+            // Signup ke baad automatic session logout
+            await client.auth.signOut();
+
+            alert("Account created successfully! Now please login.");
+
+            window.location.href = "login.html";
 
         }
 

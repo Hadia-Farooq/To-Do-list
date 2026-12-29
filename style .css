@@ -9,9 +9,9 @@
 
 :root {
     --background: #F7F5E9;
-    --sidebar: #DCE5C5;
+    --sidebar: #cdd4b9;
     --pistachio: #A8B78B;
-    --pistachio-dark: #718653;
+    --pistachio-dark: #6b7956;
     --chocolate: #594638;
     --cream: #FFFEF8;
     --muted: #8B806F;
@@ -331,6 +331,7 @@ html, body {
     font-weight: bold;
     cursor: pointer;
     transition: 0.2s;
+    margin-top: 15px;
 }
 
 #todoForm button:hover {
@@ -338,10 +339,10 @@ html, body {
 }
 
 .form-note {
-    font-size: 9px;
+    font-size: 12px;
     color: var(--muted);
     text-align: center;
-    margin-top: 13px;
+    margin-top: 15px;
 }
 
 /* TASK LIST */
@@ -514,4 +515,31 @@ footer span {
     .header h1 {
         font-size: 21px;
     }
+}
+.task-item {
+    background: #F7F5E9;
+    border: 1px solid #E5E6D5;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.task-item h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.task-item p {
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.task-item button {
+    padding: 7px 12px;
+    margin-right: 7px;
+    border: none;
+    border-radius: 6px;
+    background: #718653;
+    color: white;
+    cursor: pointer;
 }

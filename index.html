@@ -17,13 +17,15 @@
 
         <p class="label">WORKSPACE</p>
 
-        <nav>
-            <a href="#" class="active">▦ &nbsp; Dashboard</a>
-            <a href="#allTasks">☷ &nbsp; All Tasks</a>
-            <a href="#allTasks">✓ &nbsp; Completed</a>
-            <a href="#allTasks">◷ &nbsp; Pending</a>
-        </nav>
+       <nav>
+    <a href="#" class="active" data-filter="all">▦ &nbsp; Dashboard</a>
 
+    <a href="#allTasks" data-filter="all">☷ &nbsp; All Tasks</a>
+
+    <a href="#allTasks" data-filter="completed">✓ &nbsp; Completed</a>
+
+    <a href="#allTasks" data-filter="pending">◷ &nbsp; Pending</a>
+</nav>
         <div class="sidebar-footer">
          
             <div>
@@ -113,12 +115,7 @@
                         required
                     >
 
-                    <label for="description">Description</label>
-                    <textarea
-                        id="description"
-                        placeholder="Add some details..."
-                    ></textarea>
-
+                    
                     <button type="submit" id="submitBtn">
                         + &nbsp; Add New Task
                     </button>
@@ -165,8 +162,9 @@
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+
+
 <script src="app.js"></script>
-<script src="auth-client.js"></script>
 
 </body>
 </html>
